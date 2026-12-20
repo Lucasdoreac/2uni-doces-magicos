@@ -1062,6 +1062,31 @@
             .mobile-menu-toggle {
                 display: block;
             }
+
+            .header-content {
+                flex-wrap: wrap;
+                min-height: auto;
+                padding: 10px var(--space-md);
+                gap: var(--space-sm);
+            }
+            .logo-container {
+                height: auto;
+            }
+            .logo-image {
+                width: 44px;
+                height: 44px;
+                padding: 6px;
+            }
+            .logo-header-svg {
+                height: 34px;
+            }
+            .cta-button {
+                padding: 8px 16px;
+                font-size: 0.9rem;
+            }
+            .about-image::before {
+                right: 0;
+            }
             
             .hero-container {
                 grid-template-columns: 1fr;
@@ -1105,7 +1130,7 @@
 
         @media (max-width: 480px) {
             .hero {
-                padding: var(--space-xl) var(--space-sm);
+                padding: calc(var(--space-xl) + 65px) var(--space-sm) var(--space-xl);
             }
             
             .products {
@@ -1140,9 +1165,24 @@
                 justify-content: center;
             }
         }
-    </style>
+    .skip-link {
+        position: absolute;
+        left: -9999px;
+        top: 0;
+        background: #25D366;
+        color: #222222;
+        padding: 10px 20px;
+        z-index: 9999;
+    }
+    .skip-link:focus { left: 0; }
+    a:focus-visible, button:focus-visible {
+        outline: 3px solid #25D366;
+        outline-offset: 2px;
+    }
+</style>
 </head>
 <body>
+    <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
     <!-- Header Premium V2 -->
     <header class="header">
         <div class="header-content">
@@ -1175,9 +1215,10 @@
     </header>
 
     <!-- Hero Section Premium V2 -->
+    <main id="conteudo">
     <section id="inicio" class="hero">
         <div class="hero-container">
-            <div class="hero-content" data-aos="fade-right">
+            <div class="hero-content" data-aos="fade-up">
                 <h1 class="hero-title">Doces Mágicos</h1>
                 <h2 class="hero-subtitle">Criados com amor por duas amigas especiais</h2>
                 <p class="hero-description">
@@ -1196,7 +1237,7 @@
                 </div>
             </div>
             
-            <div class="hero-image" data-aos="fade-left">
+            <div class="hero-image" data-aos="fade-up">
                 <img src="2Uni.jpeg" alt="2UNI Doces Mágicos - Logo Oficial" class="logo-showcase">
             </div>
         </div>
@@ -1205,7 +1246,7 @@
     <!-- Sobre Section V2 -->
     <section id="sobre" class="about">
         <div class="about-container">
-            <div class="about-image" data-aos="fade-right">
+            <div class="about-image" data-aos="fade-up">
                 <div class="about-placeholder">
                     <div class="about-icons">
                         <i class="ph-fill ph-heart-straight"></i>
@@ -1214,7 +1255,7 @@
                 </div>
             </div>
             
-            <div class="about-content" data-aos="fade-left">
+            <div class="about-content" data-aos="fade-up">
                 <h2>Nossa História</h2>
                 <h3>A magia de duas amigas unidas</h3>
                 <p>
@@ -1387,6 +1428,7 @@
     </section>
 
     <!-- Footer Premium V2 -->
+    </main>
     <footer class="footer">
         <div class="footer-content">
             <!-- Brand Section -->
