@@ -1,6 +1,6 @@
 # 2UNI — revisão e pendências para a responsável
 
-Esta cópia local foi revisada sem publicação, commit ou envio à branch remota. A versão atual preserva a identidade visual e os arquivos de imagem existentes, mas não deve ser tratada como um catálogo ou canal de pedidos ativo.
+Esta versão preserva a identidade visual e os arquivos de imagem existentes, mas não deve ser tratada como um catálogo ou canal de pedidos ativo. Os dados comerciais seguem pendentes de confirmação.
 
 ## O que foi deliberadamente removido ou evitado
 
@@ -31,7 +31,7 @@ A página informa que não recebe pedidos e que catálogo e atendimento aguardam
 - Para exibir contato, use endereço/URL efetivo e validado, rótulo acessível que explique o destino e teste o link. Não invente número, formulário ou comportamento.
 - Se for adicionado formulário, conecte-o a um serviço real com consentimento, aviso de privacidade, validação e confirmação de envio; até isso existir, não simule envio no front-end.
 - Antes de publicar, revise cada link, texto, preço, imagem, política e canal em celular e desktop; peça aprovação final da Luciana.
-- O workflow em `.github/workflows/deploy.yml` publica alterações do branch configurado. Portanto, esta tarefa não fez commit nem push. Não mescle nem envie esta cópia até a revisão independente e autorização de publicação.
+- O workflow em `.github/workflows/deploy.yml` publica alterações no branch configurado. Revise os dados e obtenha a autorização necessária antes de publicar novas alterações.
 
 ## Testes locais
 
